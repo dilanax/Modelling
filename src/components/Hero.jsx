@@ -21,7 +21,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-          className="z-10 flex flex-col justify-center md:col-span-7"
+          className="order-2 z-10 flex flex-col justify-center md:order-1 md:col-span-7"
         >
           <div className="mb-6 flex flex-wrap items-center gap-3">
             <div className="inline-flex w-fit items-center gap-2.5 rounded-sm border border-[var(--border-accent)] bg-[var(--bg-surface)] px-4 py-2">
@@ -80,7 +80,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.97 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.95, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-          className="relative md:col-span-5"
+          className="relative order-1 md:order-2 md:col-span-5"
         >
           <div className="group relative aspect-[4/5] w-full overflow-hidden rounded-sm border border-[var(--border-accent)] bg-[var(--bg-surface)] shadow-2xl shadow-black/40">
             <img

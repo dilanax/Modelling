@@ -9,6 +9,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollEnhancements from "./components/ScrollEnhancements";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
+import MobileBottomNav from "./components/MobileBottomNav";
 
 export default function App() {
   const [lightboxState, setLightboxState] = useState({
@@ -56,6 +57,7 @@ export default function App() {
       />
 
       <FloatingWhatsApp />
+      <MobileBottomNav />
     </div>
   );
 }

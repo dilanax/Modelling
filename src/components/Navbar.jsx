@@ -16,16 +16,16 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-primary)]/85 backdrop-blur-md transition-colors duration-300">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 sm:py-4 md:px-10">
         {/* Left: Bold Brand Wordmark */}
         <a
           href="#hero"
-          className="font-[family-name:var(--font-display)] text-xl font-bold tracking-[0.14em] text-[var(--text-primary)] uppercase transition-colors hover:text-[var(--accent)] md:text-2xl"
+          className="font-[family-name:var(--font-display)] text-lg font-bold tracking-[0.12em] text-[var(--text-primary)] uppercase transition-colors hover:text-[var(--accent)] sm:text-xl md:text-2xl"
         >
           DILAN AVISHKA
         </a>
 
-        {/* Center: Bold Navigation Links */}
+        {/* Center: Desktop Navigation Links */}
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {navLinks.map((link) => (
             <a
@@ -38,15 +38,13 @@ export default function Navbar() {
           ))}
         </nav>
 
-        {/* Right: Theme Switcher, CTA & Mobile Toggle */}
-        <div className="flex items-center gap-3">
-          <div className="hidden sm:block">
-            <ThemeSwitcher />
-          </div>
+        {/* Right: Theme Switcher, Desktop CTA & Mobile Menu Toggle */}
+        <div className="flex items-center gap-2.5 sm:gap-3">
+          <ThemeSwitcher />
 
           <a
             href="#contact"
-            className="hidden rounded-sm bg-[var(--accent)] px-5 py-2.5 text-sm font-bold tracking-wider text-[var(--accent-contrast)] uppercase transition-all duration-300 hover:bg-[var(--accent-hover)] sm:inline-flex"
+            className="hidden rounded-sm bg-[var(--accent)] px-5 py-2.5 text-sm font-bold tracking-wider text-[var(--accent-contrast)] uppercase transition-all duration-300 hover:bg-[var(--accent-hover)] lg:inline-flex"
           >
             BOOK ME
           </a>
@@ -54,7 +52,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-[var(--border-accent)] bg-[var(--bg-surface)] text-[var(--text-primary)] transition-colors hover:border-[var(--accent)] lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[var(--border-accent)] bg-[var(--bg-surface)] text-[var(--text-primary)] transition-colors hover:border-[var(--accent)] lg:hidden"
             aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={mobileOpen}
           >
@@ -73,14 +71,7 @@ export default function Navbar() {
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
             className="overflow-hidden border-t border-[var(--border-subtle)] bg-[var(--bg-primary)]/95 backdrop-blur-lg lg:hidden"
           >
-            <nav className="flex flex-col space-y-5 px-6 py-7" aria-label="Mobile">
-              <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4 sm:hidden">
-                <span className="text-xs font-semibold tracking-wider text-[var(--text-muted)] uppercase">
-                  Color Theme
-                </span>
-                <ThemeSwitcher />
-              </div>
-
+            <nav className="flex flex-col space-y-5 px-6 py-7" aria-label="Mobile drawer">
               {navLinks.map((link) => (
                 <a
                   key={link.href}

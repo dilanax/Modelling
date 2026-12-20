@@ -15,7 +15,7 @@ export default function FloatingWhatsApp() {
   const scrollRotation = useTransform(scrollYProgress, [0, 1], [0, 180]);
 
   return (
-    <div className="no-print fixed right-5 bottom-5 z-50 flex items-center sm:right-6 sm:bottom-6">
+    <div className="no-print fixed right-4 bottom-20 z-50 flex items-center lg:right-6 lg:bottom-6">
       <a
         href={whatsappUrl}
         target="_blank"
