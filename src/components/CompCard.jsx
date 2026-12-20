@@ -172,7 +172,7 @@ export default function CompCard() {
                   <p className="text-sm font-semibold tracking-wider text-[var(--text-muted)] uppercase">
                     {item.label}
                   </p>
-                  <p className="mt-2 font-[family-name:var(--font-display)] text-4xl font-bold text-[var(--text-primary)] sm:text-5xl">
+                  <p className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold text-[var(--text-primary)] sm:text-5xl">
                     {item.value}
                   </p>
                   <p className="mt-1 text-base font-medium text-[var(--accent)]">

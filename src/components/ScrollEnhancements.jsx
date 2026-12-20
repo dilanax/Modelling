@@ -44,7 +44,7 @@ export default function ScrollEnhancements() {
             transition={{ duration: 0.25 }}
             onClick={scrollToTop}
             aria-label="Scroll back to top"
-            className="no-print fixed right-10 bottom-28 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-accent)] bg-[var(--bg-surface)]/90 text-[var(--accent)] shadow-lg backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)]"
+            className="no-print fixed right-7 bottom-28 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-accent)] bg-[var(--bg-surface)]/90 text-[var(--accent)] shadow-lg backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] sm:right-10 sm:bottom-32"
           >
             <ArrowUp className="h-5 w-5" />
           </motion.button>

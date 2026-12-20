@@ -91,9 +91,9 @@ export default function Contact() {
                   href={`mailto:${contact.email}`}
                   className="group flex items-center justify-between border-b border-[var(--border-subtle)] pb-3.5 text-base font-medium text-[var(--text-primary)] transition-colors hover:text-[var(--accent)]"
                 >
-                  <span className="inline-flex items-center gap-3">
-                    <Mail className="h-5 w-5 text-[var(--accent)]" />
-                    <span>{contact.email}</span>
+                  <span className="inline-flex min-w-0 items-center gap-3">
+                    <Mail className="h-5 w-5 shrink-0 text-[var(--accent)]" />
+                    <span className="truncate">{contact.email}</span>
                   </span>
                   <ArrowUpRight className="h-5 w-5 text-[var(--text-muted)] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent)]" />
                 </a>

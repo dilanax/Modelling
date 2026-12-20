@@ -9,7 +9,7 @@ export default function Footer() {
   )}`;
 
   return (
-    <footer className="relative overflow-hidden border-t border-[var(--border-accent)] bg-[var(--bg-surface)] pt-20 pb-10 transition-colors duration-300">
+    <footer className="relative overflow-hidden border-t border-[var(--border-accent)] bg-[var(--bg-surface)] pt-20 pb-28 transition-colors duration-300 sm:pb-10">
       <div className="mx-auto max-w-7xl px-6 md:px-10">
         {/* Multi-column Structured Footer */}
         <div className="grid grid-cols-1 gap-12 border-b border-[var(--border-subtle)] pb-14 md:grid-cols-12">
